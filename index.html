@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JP Digital Services : assistance virtuelle, graphisme, création web, réseaux sociaux et support client.">
+  <title>JP Digital Services | Solutions numériques</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fc;
+      color: #243247;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      background: #14243a;
+      color: white;
+      padding: 16px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 19px;
+    }
+
+    .logo-icon {
+      background: #0878d9;
+      padding: 10px;
+      border-radius: 10px;
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #65b8ff;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #14243a, #075ba8);
+      color: white;
+      padding: 90px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      color: #e2efff;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 13px 23px;
+      background: #0878d9;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #0562b3;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #14243a;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .intro {
+      text-align: center;
+      color: #637187;
+      max-width: 700px;
+      margin: 0 auto 35px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #e3eaf2;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    }
+
+    .card h3 {
+      color: #075ba8;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: #eaf1f8;
+    }
+
+    .about-content {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      padding: 22px;
+      border-left: 4px solid #0878d9;
+      border-radius: 8px;
+    }
+
+    .contact {
+      background: #14243a;
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    .contact p {
+      margin: 12px 0;
+      color: #e2efff;
+    }
+
+    .contact a {
+      color: #65b8ff;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #0c192a;
+      color: #cbd8e6;
+      text-align: center;
+      padding: 22px;
+      font-size: 14px;
+    }
+
+    @media(max-width: 750px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+
+      .services,
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <span class="logo-icon">JP</span>
+        <span>JP DIGITAL SERVICES</span>
+      </div>
+
+      <div>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#apropos">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="accueil">
+  <div class="container">
+    <h1>Votre partenaire pour vos projets numériques</h1>
+
+    <p>
+      Nous accompagnons les entrepreneurs, les petites entreprises
+      et les particuliers avec des solutions numériques pratiques
+      et professionnelles.
+    </p>
+
+    <a href="#services" class="btn">Découvrir nos services</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Nos services</h2>
+
+    <p class="intro">
+      Des solutions adaptées pour améliorer votre présence
+      numérique et faciliter vos activités.
+    </p>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>Assistance virtuelle</h3>
+        <p>
+          Saisie, mise en forme de documents, gestion de messages
+          et organisation de tâches.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Support client</h3>
+        <p>
+          Assistance aux clients, réponses aux questions fréquentes
+          et suivi des demandes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Graphisme</h3>
+        <p>
+          Création de flyers, affiches, visuels publicitaires
+          et publications pour les réseaux sociaux.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Réseaux sociaux</h3>
+        <p>
+          Préparation de contenus, calendriers éditoriaux,
+          légendes et publications.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Création web</h3>
+        <p>
+          Création de pages vitrines et de sites web
+          responsives adaptés à vos besoins.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Langues et rédaction</h3>
+        <p>
+          Traduction français-anglais, relecture et rédaction
+          de contenus courts selon les compétences disponibles.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div class="container">
+    <div class="about-content">
+      <h2 class="section-title">À propos de JP Digital Services</h2>
+
+      <p>
+        Basée au Bénin, JP Digital Services est une activité
+        indépendante en lancement, ouverte aux collaborations
+        à distance avec des clients francophones et anglophones.
+      </p>
+
+      <p style="margin-top:15px">
+        Notre objectif est de proposer des solutions numériques
+        accessibles, soignées et adaptées à chaque besoin.
+      </p>
+
+      <p style="margin-top:15px">
+        Chaque mission commence par une définition claire
+        du besoin, du délai, du livrable et du tarif.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="container">
+    <h2 class="section-title">Projets de démonstration</h2>
+
+    <p class="intro">
+      Voici des exemples de réalisations que nous préparons
+      pour présenter nos services.
+    </p>
+
+    <div class="projects">
+
+      <div class="project">
+        <h3>Pack de communication</h3>
+        <p>
+          Concept de visuels publicitaires et de publications
+          pour une petite entreprise.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Site web vitrine</h3>
+        <p>
+          Exemple de site web responsive pour présenter
+          une activité professionnelle.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Assistance administrative</h3>
+        <p>
+          Exemple de mise en forme de documents
+          et d'organisation de tâches.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Contenu bilingue</h3>
+        <p>
+          Exemple de contenu en français et en anglais
+          pour une communication professionnelle.
+        </p>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;margin-top:20px;color:#637187">
+      Ces exemples sont des concepts de démonstration,
+      et non des commandes clients déjà réalisées.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Parlons de votre projet</h2>
+
+    <p>
+      Vous avez besoin d'un service numérique ?
+      Contactez-nous pour discuter de votre projet.
+    </p>
+
+    <p>
+      E-mail :
+      <a href="mailto:jpdigitalservices6@gmail.com">
+        jpdigitalservices6@gmail.com
+      </a>
+    </p>
+
+    <p>
+      WhatsApp :
+      <a href="https://wa.me/2290158789161" target="_blank">
+        +229 01 58 78 91 61
+      </a>
+    </p>
+
+    <p>Localisation : Bénin</p>
+    <p>Langues : Français et anglais</p>
+
+    <a class="btn"
+       href="https://wa.me/2290158789161"
+       target="_blank">
+       Nous contacter sur WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 JP Digital Services. Tous droits réservés.</p>
+  <p>Solutions numériques et assistance à distance.</p>
+</footer>
+
+</body>
+</html>
